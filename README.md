@@ -2,6 +2,13 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Prerequisites
+
+Make sure you have the following versions installed:
+
+- Node.js v24.4.0
+- npm v11.4.2
+
 ## Available Scripts
 
 In the project directory, you can run:
